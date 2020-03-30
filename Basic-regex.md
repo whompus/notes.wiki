@@ -1,0 +1,1 @@
+[Basic regex](https://github.com/whompus/notes/blob/master/LFCS/basic_regex.md)
